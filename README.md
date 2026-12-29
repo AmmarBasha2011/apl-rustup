@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة rustup للغة APL
 
 مكتبة rustup للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rustup`.
